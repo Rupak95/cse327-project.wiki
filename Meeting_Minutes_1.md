@@ -1,5 +1,5 @@
 Date/Location: 29-10-2019,NSU CAMPUS, LIBRARY
-Attendees: [[M], [SY”] ,[SY], [MK]] 
+Attendees: [ [M], [SY”] ,[SY], [MK] ] 
 Start Time: [11 AM!]
 End Time: [2 PM!]
 Decisions
