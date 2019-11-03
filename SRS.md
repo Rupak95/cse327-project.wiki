@@ -115,10 +115,14 @@ OTHER FUNCTIONS
 8. NEWS AND INFO
 Where all user can full fill the requirement as they want.
 Also, some co functional attributes in the system where user can see all latest notices also have our developer management login panel.
+
 SEARCH AND FREE HEALTH CARE SYSTEM:
 *As a user I want  the mass migration during the Hajj is paralleled in scale, and no one face numerous problems like pilgrims face namerious problem.
+
 *As a user  I want to Including RFID tags there are many types of identification and sensor devices developed for efficient use. Such technologies can be used together with the database systems and can be extremely useful in improving the Hajj management. 
+
 *As a user the  information provided by the pilgrims can be organized in the Hajj database and can be used to effectively identify individuals also want  over 95 percent hajj pilgrims travel to Saudi Arabia through hajj agencies.
+
 *As a user I want most of the face no problem through their health during Hajj. 
 
 *As a user I want some truly dedicated agencies who wants to take care about pilgrims health use and they doing it free of cost. 
@@ -133,17 +137,26 @@ Hajj agency :
 As a user, I want  valid license agency that is approved by government.
     -Ensure that there is a log in system where the user is able to check this.
 As a user, I want to there is no chance to fall in a fake agency.
+
 As a user, I want  to valid  agencies id, address, phone number ,email id etc. that is recorded in government list.  .
+
 As a user, I want agencies address is approved by the google map so that any one can easily find them.
+
 As a user, I want a simple process of contact option  so that  I can easily contact with them.
+
 As a user, I want best package’s than any other agencies.
+
     -Ensure that there is a option that the user can able to talk about package’s price and cancel it
      any time 
+
 As a user, I want guaranty  that they give the best service of any other agencies.
+
 As a user, I want Haji’s can purchase their packages via online.
+
      -Ensure that there is a scope if any user cancel any package’s ,they must be get back their
         amount.  
 As a user, I want Haji’s can be paid via credit cards,PayPal.
+
 As a user, I want the best hotel with best price. 
       -Ensure that there is must be a system that user can change the hotel if they do not like it after
         the booking.
@@ -152,14 +165,23 @@ As a user, I want valid hajj flight ,there is no delay issue.
 
 Notice:
  As a user, I want  up to date notice off all time that must be in the notice board.
+
  As a user, I want any announcement like Haji’s flight, passport, all documents collection etc  that provided via notice board.
+
  As a user, I want If any users do not find any conformation mail or message after the registration of hajj that announce the problem via notice board.
+
  As a user, I want to right to ask for any help through the chat box. 
+
  As a user, I want a complain box where users can complain about any issue.
+
  As a user, I want security to no individual or organization will receive any personal data of  users.
+
  As a user, I want  a message option where send conformation message about the flight issue, hotel reservation, hotel name check in ,check out issue.
+
  As a user, I want to go through notice and can see information about agencies and guide with valid information and their contact numbers.
+
  As a user, I want online supports 24 hours until the end of hajj during the hajj time.
+
 
 Guides:
 As a user I want an experienced and specialist guide for Hajj, who will assist hajji throughout
@@ -177,17 +199,27 @@ email address, national id card number /passport number
 
 News Information:
 As a user News Information is much important for us. Where we can find out up to date news
-information. As a user, I want to see about agencies, Hajj Flight, Training and guides with valid
-information and their contact numbers. As a user, I want up to date 24 hours news Information
-until the end of hajj during the hajj time. As a user I want to see previous present News
+information.
+
+ As a user, I want to see about agencies, Hajj Flight, Training and guides with valid
+information and their contact numbers. 
+
+As a user, I want up to date 24 hours news Information
+until the end of hajj during the hajj time.
+
+ As a user I want to see previous present News
 Information about any Hajj Incident record, like if someone die during the hajj, we know some
 agency break some rules I want what step taken for them their information, if some guide
 misbehaves with hajji what step they try to solve it. All information must be there with valid
 information about them.
+
+
 As a user I want reliable news about hajj, where we can trust this news. As a user if we want
 information about hajji’s all kinds of expenses, issues of death certificates and passport for the
 pilgrims who passed way. As a user we want information and news about agency approved by
 the government
+
+
 As a user we want statistic on Bangladeshi pilgrim, like previous year’s record, govt. pilgrims’
 number, aero plane flare, ship fare, govt. non-govt. pilgrims’ year wise statistics, Details about
 Hajj from like 2000-2019.
@@ -213,6 +245,7 @@ Ensure the User is able to
 User Story: Contact
 As a user, I want to see contact information of Haji’s so that I can contact with
 them
+
 As a user I want to see contact information of an individual Haji’s so that I can
 track him/her when need
 
@@ -229,18 +262,31 @@ Ensure the user is able to do
 Nonfunctional requirements and it’s important as functional ones for our team.
 We will make sure every possible site work for the system. So, our focus is for: Good Performance
 Scalability
+
 Capacity
+
 Availability
+
 Reliability
+
 Recoverability
+
 Maintainability
+
 Serviceability
+
 Security
+
 Regulatory
+
 Manageability
+
 Environmental
+
 Data Integrity
+
 Usability
+
 Interoperability
  
 
