@@ -1,9 +1,9 @@
-Date/Location: 11-November-2019 at 12:30 in NSU CAMPUS
+Date/Location: 03-November-2019 at 12:30 in NSU CAMPUS
 
 Information Updates/Reminders
 
 =============================
-*	The next 3 day, we are going to work on coding standard and documentation.
+*	The next 1 day, we are going to work on coding standard and documentation.
 
 
 
