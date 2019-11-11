@@ -8,7 +8,7 @@ Decisions
 =========
 * [We draw the ER Diagram by hand.]
 * [By using MySql we will make our scheme]
-* [For the user interface we will use html and then we will take the screenshot of them]
+* [For the user interface it sould be in hand draw]
 
 
 Actions
