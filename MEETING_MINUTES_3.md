@@ -1,5 +1,5 @@
 
-Date/Location: 10-11-2019, NSU CAMPUS
+Date/Location: 14-11-2019, NSU CAMPUS
 Attendees:[SR”, SR , M , MK] 
 Time: [12:40 PM!]
 End Time: [1:00 PM!]
