@@ -1,4 +1,4 @@
-Date/Location: 29-10-2019,NSU CAMPUS, LIBRARY
+Date/Location: 02-11-2019,NSU CAMPUS, LIBRARY
 Attendees: [ [M], [SY”] ,[SY], [MK] ] 
 Start Time: [11 AM!]
 End Time: [2 PM!]
@@ -12,9 +12,11 @@ Decisions
 Actions
 =======
 1.
- [* NEED A PROG. LANGAUGE WHICH IS SUITABLE FOR PROJECT MANAGEMENT]
+ 
+[* NEED A PROG. LANGAUGE WHICH IS SUITABLE FOR PROJECT MANAGEMENT]
 
 2.
+
  [*Need a Trello board created for this project and team. Actions and other details will be posted there. Columns used need to be decided.
 
 *Need a github account for this project
