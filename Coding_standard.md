@@ -95,6 +95,12 @@ This style does make the functions easier to read but also has a disadvantage â€
 
 
 
+
+
+
+
+
+
 2. PSR-2 Coding Style Guide
 
 
@@ -361,6 +367,11 @@ switch ($condition) {
 
 
 
+
+
+
+
+
 3. Cake PHP Coding Standards
 
 
@@ -414,6 +425,8 @@ if ($value === null) {
 
 
 Writing the check target on the left is called a Yoda notation. If the === was to be mistaken with =, $value = nulldoesn't result in an error, but null = $value does. Because of this, Yoda notations are said to reduce bugs. However, Yoda notations are not recommended in the CakePHP coding standard, especially when considering code legibility.
+
+
 
 
 
