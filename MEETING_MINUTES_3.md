@@ -20,8 +20,10 @@ Actions
 
 
 Action	Allocated team member(s)	deadline
-Action-1	SR, MK	13/11/2019
-Action-2	                      SR"	13/11/2019
-Action-3	M,	10/11/2019
+Action-1	___SR, MK	___________13/11/2019
+
+Action-2	_____SR"	__________13/11/2019
+
+Action-3	____M,MK	__________10/11/2019
 …..	…..	…..
 
