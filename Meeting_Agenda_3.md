@@ -5,7 +5,7 @@ Date/Location: 09-NOVEMBER-2019 at 01:00 PM in NSU CAMPUS
 Information Updates/Reminders
 
 =============================
-*	The next 2 day, we are going to work on a ER Diagram, Scheme 
+*	The next 6 day's, we are going to work on a ER Diagram, Scheme 
   and User Interface.
 
 
