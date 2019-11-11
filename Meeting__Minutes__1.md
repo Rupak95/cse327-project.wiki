@@ -26,7 +26,10 @@ Actions
 
 
 Action 	Allocated       team member(s) 	      deadline
-Action-1 	           SY”, M	     30/11/2019
-Action-2 	           SY , MK	     30/11/2019
+
+Action-1 	           SY”, M	     03/11/2019
+
+Action-2 	           SY , MK	     03/11/2019
+
 		
 
