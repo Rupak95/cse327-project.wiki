@@ -1,6 +1,6 @@
 
 
-Date/Location: 28-October-2019 at 11:00 in NSU CAMPUS 
+Date/Location: 01-NOVEMBER-2019 at 11:00 in NSU CAMPUS 
 
 Information Updates/Reminders
 
