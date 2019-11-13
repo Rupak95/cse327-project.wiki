@@ -1,7 +1,7 @@
 CODING STANDARD
 
-1.WordPress Coding Standard
-About WordPress
+1.**WordPress Coding Standard**
+About WordPress :
 
 
 WordPress is an open source software written in PHP mainly used to create blogs. This is another fairly old framework, but there are still many blogs and websites created with WordPress. Since there are no WordPress developers participating in PHP-FIG, the coding standards follow a different mindset than that of PSR.
@@ -104,7 +104,7 @@ This style does make the functions easier to read but also has a disadvantage â€
 2. PSR-2 Coding Style Guide
 
 
-About PSR
+About PSR:
 
 
 PSR is a standard established by PHP-FIG(PHP Framework Interop Group). PHP has various frameworks and libraries such as Zend Framework and Symfony, but all have slightly different coding standards. So PHP-FIG, having involved members from each framework, established a coding standard that could be used for all PHP frameworksâ€¦PSR.
@@ -117,7 +117,7 @@ PSR-0 and PSR-4
 
 
 PSR-0 and PSR-4 are both standards concerning namespaces, class names and file paths. Since October 2014, PSR-0 has been deprecated. PSR-4 is now recommended as an alternative. https://www.php-fig.org/psr/psr-0/ Since PHP has an autoload mechanism, each class name with a namespace must have one corresponding file path.
-PSR-0
+PSR-0 :
 
 
 In PSR-0, the following rules are defined for the correspondence between class names with a namespace and file paths:
@@ -138,7 +138,7 @@ Class Name with NamespaceCorresponding File PathNotes\vendorname\namespace\Class
 
  special meaning\vendorname\name_space\Class_Name/project/path/name_space/Class/Name.php_ in class names are replaced with /
 
-PSR-4
+PSR-4 :
 
 
 PSR-4 is a new standard replacing PSR-0. Major changes are:
@@ -188,7 +188,7 @@ class Something
 }
 
 
-PSR-2 Coding Style Guide
+PSR-2 Coding Style Guide :
 
 
 PSR-2 is an extension of the PSR-1 coding standard. Some examples of its contents are:
@@ -233,7 +233,7 @@ class ClassName extends ParentClassName implements
 
 Since there are quite a few standards that recommend writing { on the same line like class ClassName {, this may be a style which you haven't seen before.
 
-Defining Properties
+Defining Properties : 
 In PSR-2, you must not omit public/protected/private modifiers. In PHP, properties become public if these are omitted, but because it is hard to tell if one purposely omitted these modifiers or they just forgot, you should always explicitly write public. The static keyword comes next. You must not use var when defining properties because you can't add any modifiers to var.
 
 
@@ -253,7 +253,7 @@ class ClassName
      private $property1, $property2;
 }
 
-Methods
+Methods : 
 
 
 Like properties, you must have either one of public/protected/private and abstract/final comes after them if used. static is the last modifier. You must not put any spaces before and after braces, and you must put a newline before curly braces. Also, you must not put any whitespaces before commas in arguments, and you must put one whitespace after them.
@@ -292,7 +292,7 @@ $closure = function ($a, $b) use ($c) {
 };
 
 
-Conditional Statements
+Conditional Statements : 
 
 
 For conditional statements,
@@ -372,18 +372,18 @@ switch ($condition) {
 
 
 
-3. Cake PHP Coding Standards
+3. Cake PHP Coding Standards:
 
 
-About CakePHP
+About CakePHP : 
 
 
 CakePHP is an open source web framework. Many long web services are likely to be using CakePHP. Since developers from CakePHP participate in PHP-FIG, the standards basically follow PSR-2. However, there are a few additional standards to be followed.
 
 
-Line Length
+Line Length :
 PSR-2 recommends lines to be under 120 characters, but this was not required. However, in CakePHP coding standards, lines are recommended to be under 100 letters and are required to be under 120 letters.
-Ternary Operators
+Ternary Operators : 
 
 
 You must not nest ternary operators.
@@ -399,7 +399,7 @@ if(isset($options['variable']) && isset($options['othervar'])) {
 }
 
 
-Comparison
+Comparison : 
 For comparison, you should use strict comparison (===, !==) whenever possible.
 if ($value === null) {
     // ...
@@ -434,12 +434,12 @@ Writing the check target on the left is called a Yoda notation. If the === was t
 4. FuelPHP Coding Standards
 
 
-About FuelPHP
+About FuelPHP : 
 
 FuelPHP is an open source web framework written in PHP. It is slightly newer than the other introduced frameworks such as Symfony, but has standards with a different mindset than PSR.
 
 
-Naming Conventions for Methods and Variables
+Naming Conventions for Methods and Variables :
 In FuelPHP, you must use snake_case for method and variable names. Also, you must put a newline before { in classes and methods as also stated in PSR-2.
 
 
@@ -462,7 +462,7 @@ Standard functions in PHP are defined in snake_case, so there are cases where me
 Starting private/protected method and property names with an underscore is a remainder of an old practice. Before PHP4, defining private methods and properties was not supported, so there was a practice to start names of private methods and properties with an underscore.
 
 
-Put a Newline Before Curly Braces in Conditional Statements
+Put a Newline Before Curly Braces in Conditional Statements :
 In PSR-2 you were to put a newline before curly braces in class and method definitions, but there was nothing about curly braces in conditional statements. In FuelPHP, you also must put a newline before curly braces in conditional statements.
 if ($condition)
 {
