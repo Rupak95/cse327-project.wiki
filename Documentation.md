@@ -1,7 +1,7 @@
 A DocBlock is a piece of inline documentation in our source code that informs that what a class, method or other Structural Element its function is.
 
 
-Definition and recognizes the following Structural Element:
+**Definition and recognizes the following Structural Element:**
 
 
 •	Function
@@ -24,7 +24,7 @@ Definition and recognizes the following Structural Element:
 DocBlocks are always enclosed in a comment-type, called DocComment, that starts with /** and ends with */. Each line in between the opening and closing statement should start with an asterisk (*). Every DocBlock precedes exactly one Structural Element and all contents of the DocBlock apply to that associated element.
 
 
-For a example:
+**For a example:**
 
 
            <?php
@@ -63,8 +63,10 @@ class Def
 }
 
 
-EXAMPLE of DOCBLOCK:
+**EXAMPLE of DOCBLOCK:**
 
+
+***
 
 <?php
  /**
@@ -125,3 +127,5 @@ shows the closing statement */, which is the same as that for a multiline commen
 
 
 
+
+***
