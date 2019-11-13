@@ -1,7 +1,9 @@
 CODING STANDARD
 
-1.**WordPress Coding Standard**
-About WordPress :
+**1.WordPress Coding Standard**
+
+**About WordPress :**
+
 
 
 WordPress is an open source software written in PHP mainly used to create blogs. This is another fairly old framework, but there are still many blogs and websites created with WordPress. Since there are no WordPress developers participating in PHP-FIG, the coding standards follow a different mindset than that of PSR.
@@ -11,13 +13,13 @@ Use Tabs for Indents
 In the WordPress Coding Standard, it is stated that you should use tabs for indents, not spaces. However, using whitespaces is allowed when lining up the code lines.
 
 
-[tab]$foo   = 'somevalue';
+*  [tab]$foo   = 'somevalue';
 
-[tab]$foo2  = 'somevalue2';
+* [tab]$foo2  = 'somevalue2';
 
-[tab]$foo34 = 'somevalue3';
+* [tab]$foo34 = 'somevalue3';
 
-[tab]$foo5  = 'somevalue4';
+* [tab]$foo5  = 'somevalue4';
 
 
 One advantage of using tabs for indents is that you can change the indent width without changing the codes itself by changing the tab width settings of your text editor. You can accommodate preferences for different indent widths. Additionally, using one tab instead of 4 whitespaces helps reduce file size.
@@ -26,8 +28,10 @@ One advantage of using tabs for indents is that you can change the indent width 
 However, some environments may not be able to show the tabs correctly. PSR recommends four spaces for indents to rule out such environment dependencies. Fairly old codes sometimes use tabs for indents.
 
 
-Whitespaces in Conditional Statements and Function Calls
-You should add a whitespace before and after braces in conditional statements such as if and for.
+**Whitespaces in Conditional Statements and Function Calls**:
+
+
+* You should add a whitespace before and after braces in conditional statements such as if and for.
 
 
 if ( $condition ) {
@@ -35,7 +39,7 @@ if ( $condition ) {
 }
 
 
-You should add whitespaces as shown below for function definitions and calls.
+* You should add whitespaces as shown below for function definitions and calls.
 
 
 function my_function( $arg1, $arg2 ) {
@@ -43,10 +47,10 @@ function my_function( $arg1, $arg2 ) {
 }
 
 
-Use Flag Values with Meaning for Function Arguments
+* Use Flag Values with Meaning for Function Arguments
 
 
-You must avoid function definitions such as:
+* You must avoid function definitions such as:
 
 
 function my_function( $arg1, $arg2 ) {
@@ -66,7 +70,8 @@ function eat
 }
 
 
-This definition will make the function call look like:
+**This definition will make the function call look like:**
+
 
 
 eat( 'mushrooms', 'slowly' );
@@ -80,7 +85,7 @@ function eat( $what, array $args ) {
 }
 
 
-The function call will look like:
+**The function call will look like:**
 
 
 eat ( 'mushrooms', array( 'speed' => 'slowly' ) );
@@ -101,10 +106,10 @@ This style does make the functions easier to read but also has a disadvantage �
 
 
 
-2. PSR-2 Coding Style Guide
+**2. PSR-2 Coding Style Guide**
 
 
-About PSR:
+**About PSR:**
 
 
 PSR is a standard established by PHP-FIG(PHP Framework Interop Group). PHP has various frameworks and libraries such as Zend Framework and Symfony, but all have slightly different coding standards. So PHP-FIG, having involved members from each framework, established a coding standard that could be used for all PHP frameworks…PSR.
@@ -113,7 +118,7 @@ PSR is a standard established by PHP-FIG(PHP Framework Interop Group). PHP has v
 PSR consists of several standards such as PSR-1, PSR-2 and PSR-4. PSR-0 and PSR-4 are coding standards for PHP’s autoloaders, and PSR-1 and PSR-2 are basic coding standards. Currently, PSR-2 is becoming the most common coding standard for PHP.
 
 
-PSR-0 and PSR-4
+**PSR-0 and PSR-4**
 
 
 PSR-0 and PSR-4 are both standards concerning namespaces, class names and file paths. Since October 2014, PSR-0 has been deprecated. PSR-4 is now recommended as an alternative. https://www.php-fig.org/psr/psr-0/ Since PHP has an autoload mechanism, each class name with a namespace must have one corresponding file path.
@@ -138,7 +143,7 @@ Class Name with NamespaceCorresponding File PathNotes\vendorname\namespace\Class
 
  special meaning\vendorname\name_space\Class_Name/project/path/name_space/Class/Name.php_ in class names are replaced with /
 
-PSR-4 :
+**PSR-4 :**
 
 
 PSR-4 is a new standard replacing PSR-0. Major changes are:
@@ -151,19 +156,22 @@ Therefore, file paths corresponding to \vendorname\name_space\Class_Name are
 •	PSR-0: /project/path/name_space/Class/Name.php
 
 •	PSR-4: /project/path/name_space/Class_Name.php
-Why there are both PSR-0 and PSR-4
+
+**Why there are both PSR-0 and PSR-4** ?
 
 Namespaces for PHP were implemented from PHP5. Namespaces don’t exist in previous PHP versions. When there were no namespaces, there was a problem where class names often conflicted.
 
 
-For example, you couldn’t define a class named ‘Mysql’ if there was another class defined by that name in one of your imported libraries. In such situations, the common practice was to add a prefix with the project’s name, like Zend_Mysql. PSR-0 made it able to handle such class names with prefixes like namespaces.
+**For example**:
+you couldn’t define a class named ‘Mysql’ if there was another class defined by that name in one of your imported libraries. In such situations, the common practice was to add a prefix with the project’s name, like Zend_Mysql. PSR-0 made it able to handle such class names with prefixes like namespaces.
 
 
 Like this, PSR-0 is a standard made to work with older codes. Even though it is deprecated, there might be a chance PSR-0 is more suitable than PSR-4 when using old PHP. However, using PSR-4 is recommended for new projects.
 PSR-1 Basic Coding Standard
 
 
-The more basic parts of PHP coding standards are defined in PSR-1. For example:
+The more basic parts of PHP coding standards are defined in PSR-1. 
+**For example:**
 
 
 •	Only <?php or <?= are allowed for PHP tags
@@ -188,7 +196,7 @@ class Something
 }
 
 
-PSR-2 Coding Style Guide :
+**PSR-2 Coding Style Guide :**
 
 
 PSR-2 is an extension of the PSR-1 coding standard. Some examples of its contents are:
@@ -209,7 +217,7 @@ PSR-2 is an extension of the PSR-1 coding standard. Some examples of its content
 
 CakePHP and Symfony, which will be explained later on in this article, are based on this PSR-2 standard.
 
-Defining Classes
+* Defining Classes:
 You must put a newline before { in class definitions. Also, extends and implements must be written on the same line as the class name.
 
 class ClassName extends ParentClassName implements Interface1, Interface2
@@ -233,7 +241,8 @@ class ClassName extends ParentClassName implements
 
 Since there are quite a few standards that recommend writing { on the same line like class ClassName {, this may be a style which you haven't seen before.
 
-Defining Properties : 
+**Defining Properties :**
+
 In PSR-2, you must not omit public/protected/private modifiers. In PHP, properties become public if these are omitted, but because it is hard to tell if one purposely omitted these modifiers or they just forgot, you should always explicitly write public. The static keyword comes next. You must not use var when defining properties because you can't add any modifiers to var.
 
 
@@ -253,7 +262,7 @@ class ClassName
      private $property1, $property2;
 }
 
-Methods : 
+**Methods :** 
 
 
 Like properties, you must have either one of public/protected/private and abstract/final comes after them if used. static is the last modifier. You must not put any spaces before and after braces, and you must put a newline before curly braces. Also, you must not put any whitespaces before commas in arguments, and you must put one whitespace after them.
@@ -284,7 +293,7 @@ class ClassName
 }
 
 
-Please note that you must not put a newline before 
+* Please note that you must not put a newline before 
 
 { in closures.
 $closure = function ($a, $b) use ($c) {
@@ -292,7 +301,7 @@ $closure = function ($a, $b) use ($c) {
 };
 
 
-Conditional Statements : 
+**Conditional Statements :**
 
 
 For conditional statements,
@@ -307,7 +316,7 @@ For conditional statements,
 •	You must put one whitespace after )
 
 
-Also, use elseif rather than else if.
+* Also, use elseif rather than else if.
 
 if ($condition1) {
     // ...
@@ -372,21 +381,22 @@ switch ($condition) {
 
 
 
-3. Cake PHP Coding Standards:
+**3. Cake PHP Coding Standards:**
 
 
-About CakePHP : 
+**About CakePHP :** 
 
 
 CakePHP is an open source web framework. Many long web services are likely to be using CakePHP. Since developers from CakePHP participate in PHP-FIG, the standards basically follow PSR-2. However, there are a few additional standards to be followed.
 
 
-Line Length :
+**Line Length :**
+
 PSR-2 recommends lines to be under 120 characters, but this was not required. However, in CakePHP coding standards, lines are recommended to be under 100 letters and are required to be under 120 letters.
 Ternary Operators : 
 
 
-You must not nest ternary operators.
+**You must not nest ternary operators.**
 
 
 $variable = isset($options['variable']) ? isset($options['othervar']) ? true : false : false;
@@ -399,7 +409,8 @@ if(isset($options['variable']) && isset($options['othervar'])) {
 }
 
 
-Comparison : 
+**Comparison :**
+
 For comparison, you should use strict comparison (===, !==) whenever possible.
 if ($value === null) {
     // ...
@@ -431,15 +442,15 @@ Writing the check target on the left is called a Yoda notation. If the === was t
 
 
 
-4. FuelPHP Coding Standards
+**4. FuelPHP Coding Standards**
 
 
-About FuelPHP : 
+**About FuelPHP :** 
 
 FuelPHP is an open source web framework written in PHP. It is slightly newer than the other introduced frameworks such as Symfony, but has standards with a different mindset than PSR.
 
 
-Naming Conventions for Methods and Variables :
+**Naming Conventions for Methods and Variables :**
 In FuelPHP, you must use snake_case for method and variable names. Also, you must put a newline before { in classes and methods as also stated in PSR-2.
 
 
@@ -462,7 +473,8 @@ Standard functions in PHP are defined in snake_case, so there are cases where me
 Starting private/protected method and property names with an underscore is a remainder of an old practice. Before PHP4, defining private methods and properties was not supported, so there was a practice to start names of private methods and properties with an underscore.
 
 
-Put a Newline Before Curly Braces in Conditional Statements :
+**Put a Newline Before Curly Braces in Conditional Statements :**
+
 In PSR-2 you were to put a newline before curly braces in class and method definitions, but there was nothing about curly braces in conditional statements. In FuelPHP, you also must put a newline before curly braces in conditional statements.
 if ($condition)
 {
@@ -470,10 +482,10 @@ if ($condition)
 }
 
 
-Use and and or Instead of && and ||
+* Use and and or Instead of && and ||
 
 
-FuelPHP recommends you to use and and or instead of && and || in terms of code legibility.
+* FuelPHP recommends you to use and and or instead of && and || in terms of code legibility.
 // not this...
 
 
@@ -500,4 +512,6 @@ if($var = 2 and 1) {
 = has higher priority than and, and && has higher priority than =, so the former is interpreted as $var = (2 && 1) and the
  value of $var becomes 1. On the other hand, the latter is interpreted as ($var = 2) and 1, so the value of $varbecomes 2. 
 These is a pretty specific case, but is worth noting.
+
+
 
