@@ -1,0 +1,1 @@
+![sol 2](https://github.com/Rupak95/cse327-project/blob/master/Capture2.PNG)
