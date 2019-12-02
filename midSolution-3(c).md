@@ -3,7 +3,9 @@
 <<? Php
 
 /**
+
 *Find maxValues from array 
+
 */
 
 $array1= array(2,13,14,15);
@@ -25,6 +27,6 @@ $large=$array1[$i];
 
 Echo “Max value:$1large;
 
-
+?>
 
 
